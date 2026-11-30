@@ -52,51 +52,6 @@ function App() {
                          price={2000}/>
         </div>
     )
-    // const [text, setText] = useState('')
-    // function handleChange(e) {
-    //     setText(e.target.value)//автоматически ставит содержание в перменную text
-    // }
-    //
-    // function handleSubmit(e) {
-    //     e.preventDefault()//предотвращает обновление страницы, чтобы локальные данные не пропадали
-    //     alert(`Отправлено: ${text}`)//выводит содержание переменной text
-    // }
-    // return (
-    //     <div>
-    //         <form onSubmit={handleSubmit}>
-    //             <input type="text" value={text} onChange={handleChange}/>
-    //             <button type="submit">Отправить</button>
-    //         </form>
-    //     </div>
-    // )
-  //счётчик, setCount - функция для изменения, useState изначальное состояние
-  // const [count, setCount] = useState(0)
-  //
-  // /* создаётся функция для возвращения значения переменной*/
-  // function hello() {
-  //   const name = "asdasd"
-  //   return <h1> Hello, {name}</h1>
-  // }
-  //
-  // function Welcome(props) {
-  //   return <p>Hello, {props.name}</p>
-  // }
-  //
-  // /* {hello()} - вызывает функцию*/
-  // return (
-  //     <div>
-  //       <h1> dsadsds</h1>
-  //       <h1>{hello()}</h1>
-  //
-  //       <Welcome name = "dasds"/>
-  //       <Welcome name = "dsdvvvvv"/>
-  //
-  //       <p>Счётчик: {count}</p>
-  //       <button onClick={()=>setCount(count+1)}>+1</button>
-  //       <button onClick={()=>setCount(count-1)}>-1</button>
-  //       <button onClick={()=>setCount(0)}>0</button>
-  //     </div>
-  // )
 }
 
 export default App
