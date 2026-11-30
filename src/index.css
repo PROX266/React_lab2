@@ -1,8 +1,4 @@
 body {
-    background: rgba(174, 170, 184, 1);
-    background-image: url("assets/background images.svg") ;
     background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+    background: rgba(174, 170, 184, 1) url("assets/background images.svg") no-repeat fixed center;
 }
